@@ -1,0 +1,13 @@
+{
+  "name": "fullstackexpress",
+  "version": "1.0.0",
+  "description": "full stack with express",
+  "license": "ISC",
+  "author": "Aks Brar",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  }
+}
